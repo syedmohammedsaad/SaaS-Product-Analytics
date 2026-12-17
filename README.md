@@ -1,28 +1,14 @@
 # SaaS Product Analytics & Customer Retention
 
-An end-to-end analytics portfolio project exploring subscription performance, customer acquisition, engagement and churn using a reproducible synthetic SaaS dataset.
+An end-to-end portfolio project exploring subscription health, acquisition, engagement and churn with Python, SQL, Power BI measures and an interactive Streamlit dashboard.
 
-> **Data transparency:** The included customer data is synthetically generated for demonstration and learning. It does not represent a real company, customer base, or actual revenue. KPI values shown by the dashboard are calculated from this dataset and should not be presented as real business outcomes.
+> **Dataset disclosure:** The bundled 600-row customer dataset is synthetic, generated for demonstration. It is not company data, real customer behaviour or actual revenue. All metrics are calculated from this sample.
 
-## Project objectives
-- Monitor subscription health with active customers, estimated MRR/ARR and churn rate.
-- Compare acquisition channels and subscription plans.
-- Explore customer engagement through sessions, feature adoption, support tickets and NPS.
-- Identify customer segments that may warrant further retention investigation.
-- Provide reproducible analysis with Python, SQL and Power BI measures.
-
-## Dashboard preview
-Run the Streamlit app to explore interactive filters, KPI cards, charts, customer-level records and CSV export.
-
-## Visualizations
-1. Customer mix by subscription plan and status.
-2. Acquisition channel volume and churn-rate comparison.
-3. Monthly signup cohort trend.
-4. Engagement vs. feature-adoption scatter plot.
-5. Plan-level churn and engagement summary.
-
-## Tech stack
-Python · Pandas · Plotly · Streamlit · SQL · Power BI (DAX)
+## Included
+- Interactive Streamlit dashboard with filters, KPI cards, Plotly charts and CSV export.
+- Synthetic customer dataset.
+- SQL business analysis queries and Power BI DAX measures.
+- Metric definitions, business questions and limitations.
 
 ## Run locally
 ```bash
@@ -35,45 +21,35 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Repository structure
-```text
-SaaS-Product-Analytics/
-├── app.py
-├── data/
-│   └── saas_customers.csv
-├── sql/
-│   └── analysis.sql
-├── powerbi/
-│   └── dax_measures.dax
-├── requirements.txt
-└── README.md
-```
+## Visualizations
+1. Customer mix by plan and subscription status.
+2. Acquisition-channel volume and churn-rate comparison.
+3. Monthly signup cohort volume (not a retention heatmap).
+4. Engagement versus feature adoption.
+5. Plan-level churn and engagement summary.
 
-## Business questions to investigate
-- Which subscription plan contributes the largest share of estimated active MRR?
-- Which acquisition channels bring the largest customer volume?
-- Do churned customers show lower engagement or feature adoption in this sample?
-- Which plan or segment has the highest churn rate?
-- Which active customers meet the exploratory low-engagement rule?
+## KPI definitions
+- Active customer: record whose status is Active.
+- Customer churn rate: churned records / all filtered records.
+- Estimated MRR: sum of monthly prices for active records.
+- Estimated ARR: estimated MRR × 12; assumes the active snapshot persists.
+- Active ARPU: estimated MRR / active customers.
 
-## Important metric definitions
-- **Active customer:** customer record with status = Active.
-- **Customer churn rate:** churned customer records divided by all customer records in the selected sample.
-- **Estimated MRR:** sum of monthly subscription prices for active records.
-- **Estimated ARR:** estimated MRR multiplied by 12; assumes the current active subscription snapshot remains unchanged.
-- **ARPU (active):** estimated MRR divided by active customers.
+Production metrics require time-aware billing and customer snapshots, credits/refunds, upgrades, downgrades and contract terms.
 
-These are simplified portfolio definitions. A production SaaS business would require transaction-level billing, refunds, upgrades/downgrades, contract terms, partial-month handling and a time-aware cohort model.
+## Business questions
+- Which plans contribute most to estimated active MRR?
+- Which acquisition channels bring the most customers?
+- How do churn rates vary across plans and channels?
+- Do engagement and feature adoption differ by status?
+- Which active customer segments may merit further investigation?
 
 ## Limitations
-- Synthetic cross-sectional customer snapshot; no actual event-level history.
-- Churn is represented as a status and date, not a full survival/time-series model.
-- No causal claims can be made about engagement and churn.
-- Cohort chart shows signup volumes, not month-by-month cohort retention. A true retention heatmap requires event or periodic customer snapshot data.
-- The rule-based attention segment is exploratory and is not a validated churn prediction model.
+- Synthetic cross-sectional snapshot, not event-level product usage.
+- Churn is represented as a status, not a survival or causal model.
+- Cohort chart shows signup volume only; true retention requires monthly activity snapshots.
+- Low-engagement filters are exploratory rules, not validated churn predictions.
+- CAC, LTV, GRR and NRR are not calculated because required cost and billing history is unavailable.
 
-## Next analytical extensions
-- Add event-level product usage and month-by-month customer snapshots.
-- Build a true cohort retention matrix and conversion funnel.
-- Add acquisition cost (CAC), lifetime value (LTV), gross revenue retention and net revenue retention when suitable data exists.
-- Validate churn drivers with out-of-time testing before considering a predictive model.
+## Stack
+Python · Pandas · Plotly · Streamlit · SQL · Power BI DAX

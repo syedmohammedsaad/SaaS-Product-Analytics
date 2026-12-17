@@ -1,0 +1,601 @@
+customer_id,signup_date,plan,acquisition_channel,country,monthly_price,status,churn_date,sessions_30d,feature_adoption_pct,support_tickets_90d,nps
+C0001,2025-02-19,Business,Referral,United Kingdom,149,Active,,30,53,5,1
+C0002,2025-11-16,Pro,Paid Search,Singapore,79,Churned,2026-03-17,21,32,1,4
+C0003,2025-01-25,Business,Content,Canada,149,Churned,2025-06-26,27,66,6,4
+C0004,2025-05-05,Business,Content,India,149,Churned,2026-05-05,35,73,7,10
+C0005,2024-10-10,Starter,Partner,India,29,Active,,26,47,7,0
+C0006,2024-07-06,Pro,Referral,Australia,79,Churned,2025-11-05,38,20,7,8
+C0007,2025-01-11,Business,Referral,Australia,149,Churned,2026-07-12,0,94,2,6
+C0008,2025-07-27,Starter,Content,Singapore,29,Active,,19,100,0,3
+C0009,2025-09-20,Business,Organic Search,Germany,149,Active,,38,24,5,7
+C0010,2025-07-12,Starter,Organic Search,Australia,29,Churned,2025-08-11,0,4,5,9
+C0011,2024-11-24,Pro,Content,Australia,79,Churned,2026-01-24,30,4,2,1
+C0012,2024-04-24,Starter,Social,India,29,Churned,2025-04-24,34,12,6,0
+C0013,2024-07-20,Starter,Referral,Australia,29,Active,,7,63,0,1
+C0014,2024-11-16,Starter,Organic Search,Germany,29,Churned,2026-11-16,35,87,6,3
+C0015,2024-06-05,Starter,Organic Search,Australia,29,Churned,2025-11-04,12,98,2,0
+C0016,2024-10-08,Pro,Organic Search,Germany,79,Active,,33,98,7,2
+C0017,2025-12-23,Pro,Content,United Kingdom,79,Active,,18,27,1,0
+C0018,2024-11-14,Pro,Social,Canada,79,Churned,2026-01-14,33,30,1,0
+C0019,2025-03-19,Pro,Organic Search,United States,79,Active,,22,17,7,6
+C0020,2025-04-20,Business,Referral,United States,149,Churned,2026-10-19,34,54,3,9
+C0021,2024-04-11,Business,Referral,Germany,149,Churned,2026-09-10,27,62,2,8
+C0022,2024-04-05,Starter,Social,Canada,29,Active,,11,20,2,5
+C0023,2024-11-09,Business,Partner,Canada,149,Active,,6,49,2,6
+C0024,2025-11-27,Business,Organic Search,Canada,149,Active,,24,89,4,8
+C0025,2025-04-22,Business,Social,United States,149,Active,,31,76,0,4
+C0026,2025-10-08,Pro,Paid Search,India,79,Active,,34,65,1,4
+C0027,2024-04-27,Starter,Content,United Kingdom,29,Churned,2024-05-27,31,53,2,3
+C0028,2025-02-07,Business,Social,Singapore,149,Active,,1,26,6,7
+C0029,2024-04-09,Business,Social,Germany,149,Churned,2026-03-10,34,38,7,10
+C0030,2024-09-03,Pro,Partner,Australia,79,Churned,2025-08-03,10,99,3,5
+C0031,2024-07-12,Starter,Content,Canada,29,Churned,2025-07-12,4,75,3,3
+C0032,2025-01-08,Business,Social,Canada,149,Active,,1,51,4,9
+C0033,2024-11-01,Business,Partner,United Kingdom,149,Active,,9,28,2,5
+C0034,2024-08-05,Pro,Paid Search,United Kingdom,79,Active,,14,81,6,0
+C0035,2025-12-16,Business,Referral,United States,149,Active,,11,39,5,4
+C0036,2024-04-24,Starter,Social,United Kingdom,29,Churned,2026-01-23,41,11,6,4
+C0037,2024-03-23,Business,Content,United Kingdom,149,Churned,2026-01-21,37,98,5,8
+C0038,2025-10-16,Business,Social,Canada,149,Active,,6,25,2,1
+C0039,2024-12-04,Business,Partner,Australia,149,Active,,7,83,6,2
+C0040,2025-06-01,Business,Social,Singapore,149,Active,,32,1,0,8
+C0041,2025-10-11,Pro,Social,United States,79,Active,,28,49,4,2
+C0042,2025-12-02,Pro,Referral,Germany,79,Churned,2026-01-31,8,60,7,5
+C0043,2024-01-15,Pro,Organic Search,Germany,79,Active,,28,81,4,8
+C0044,2024-09-08,Starter,Social,Canada,29,Active,,17,17,0,2
+C0045,2025-09-25,Pro,Paid Search,United States,79,Churned,2026-04-26,4,57,2,9
+C0046,2024-01-10,Pro,Social,Singapore,79,Active,,31,78,6,3
+C0047,2024-03-20,Business,Referral,United Kingdom,149,Churned,2025-02-17,17,4,1,10
+C0048,2024-12-21,Starter,Content,Canada,29,Active,,5,48,6,10
+C0049,2025-12-20,Pro,Content,United States,79,Churned,2026-10-20,6,16,2,6
+C0050,2024-07-07,Pro,Referral,India,79,Churned,2025-12-06,10,6,6,6
+C0051,2025-08-08,Starter,Referral,United States,29,Churned,2025-09-07,2,36,2,5
+C0052,2025-10-04,Starter,Referral,Germany,29,Churned,2025-12-03,31,71,1,3
+C0053,2024-07-23,Business,Paid Search,United Kingdom,149,Active,,41,21,7,3
+C0054,2024-11-05,Business,Content,Germany,149,Active,,32,13,5,10
+C0055,2024-04-09,Business,Organic Search,Singapore,149,Churned,2024-08-08,31,30,5,5
+C0056,2025-10-03,Starter,Social,Australia,29,Active,,37,4,2,10
+C0057,2025-07-03,Starter,Content,Singapore,29,Churned,2026-02-01,33,5,2,10
+C0058,2025-05-05,Pro,Paid Search,India,79,Active,,0,38,7,2
+C0059,2024-06-16,Starter,Partner,Canada,29,Active,,30,91,2,9
+C0060,2024-10-20,Pro,Paid Search,India,79,Churned,2025-11-19,35,57,2,7
+C0061,2025-09-04,Starter,Social,Canada,29,Active,,10,39,1,2
+C0062,2024-11-05,Business,Content,Singapore,149,Active,,9,78,1,7
+C0063,2025-07-20,Starter,Content,United States,29,Active,,34,28,1,7
+C0064,2025-11-03,Pro,Organic Search,United States,79,Active,,0,27,0,3
+C0065,2024-03-27,Pro,Referral,United Kingdom,79,Churned,2026-06-26,6,72,1,8
+C0066,2025-02-13,Pro,Social,Australia,79,Active,,12,63,4,0
+C0067,2025-05-11,Pro,Referral,Canada,79,Churned,2026-04-10,38,45,7,4
+C0068,2024-09-27,Pro,Partner,India,79,Active,,37,87,2,3
+C0069,2025-04-24,Pro,Paid Search,Canada,79,Active,,31,38,1,4
+C0070,2025-01-13,Starter,Content,United States,29,Active,,30,74,6,2
+C0071,2025-07-13,Business,Organic Search,Singapore,149,Churned,2026-01-11,16,15,3,9
+C0072,2024-05-07,Pro,Partner,Singapore,79,Churned,2026-11-06,31,59,3,8
+C0073,2024-03-06,Business,Content,United States,149,Churned,2025-03-06,4,8,5,3
+C0074,2024-12-08,Pro,Referral,United States,79,Churned,2025-01-07,25,32,2,7
+C0075,2024-08-20,Pro,Social,Singapore,79,Active,,12,56,0,6
+C0076,2025-10-01,Pro,Organic Search,India,79,Churned,2026-05-02,18,40,4,2
+C0077,2024-03-14,Pro,Social,Singapore,79,Active,,33,67,1,7
+C0078,2025-03-20,Pro,Social,Singapore,79,Active,,34,79,5,8
+C0079,2024-06-20,Starter,Social,Germany,29,Churned,2026-07-20,15,48,0,0
+C0080,2024-10-12,Pro,Organic Search,India,79,Churned,2024-12-11,25,90,0,10
+C0081,2024-10-03,Pro,Referral,United States,79,Active,,21,85,5,8
+C0082,2025-11-07,Pro,Referral,Singapore,79,Active,,37,73,2,0
+C0083,2024-01-24,Starter,Social,Canada,29,Churned,2025-06-24,1,57,7,6
+C0084,2024-06-26,Starter,Referral,United Kingdom,29,Churned,2025-06-26,19,73,4,8
+C0085,2025-03-23,Pro,Referral,Singapore,79,Churned,2025-06-22,31,62,2,5
+C0086,2024-03-13,Starter,Content,Australia,29,Churned,2026-07-13,32,60,7,8
+C0087,2025-11-11,Starter,Social,Singapore,29,Churned,2026-11-11,2,42,3,8
+C0088,2024-09-25,Business,Partner,India,149,Churned,2025-05-26,18,52,6,8
+C0089,2025-09-22,Starter,Content,Australia,29,Active,,40,47,0,1
+C0090,2025-09-15,Starter,Social,India,29,Active,,43,98,6,7
+C0091,2025-12-15,Business,Referral,Singapore,149,Active,,31,69,6,3
+C0092,2024-02-01,Starter,Paid Search,United States,29,Churned,2025-03-02,14,98,7,7
+C0093,2025-12-26,Starter,Organic Search,India,29,Active,,8,99,0,5
+C0094,2024-09-12,Business,Content,Germany,149,Churned,2025-01-11,29,76,1,5
+C0095,2024-05-06,Business,Partner,Singapore,149,Active,,20,25,1,5
+C0096,2025-12-18,Pro,Paid Search,United Kingdom,79,Active,,30,51,6,3
+C0097,2025-11-16,Pro,Partner,Canada,79,Active,,42,35,4,9
+C0098,2024-07-21,Pro,Paid Search,Canada,79,Active,,26,87,1,5
+C0099,2025-01-11,Business,Social,Australia,149,Churned,2026-07-12,33,78,1,5
+C0100,2025-05-12,Business,Partner,Germany,149,Churned,2026-06-11,13,57,7,10
+C0101,2025-12-15,Pro,Referral,Australia,79,Churned,2026-05-16,38,95,2,2
+C0102,2025-09-16,Pro,Partner,United States,79,Active,,3,93,0,5
+C0103,2025-02-01,Starter,Referral,United States,29,Churned,2025-06-02,17,62,6,10
+C0104,2024-10-16,Business,Referral,Singapore,149,Active,,19,5,6,6
+C0105,2025-06-20,Starter,Content,Australia,29,Churned,2026-11-19,16,71,0,6
+C0106,2025-07-08,Business,Paid Search,United Kingdom,149,Active,,6,92,2,1
+C0107,2025-08-18,Pro,Referral,Germany,79,Churned,2026-09-17,0,97,6,3
+C0108,2025-09-16,Starter,Content,Canada,29,Active,,29,43,4,0
+C0109,2025-01-17,Pro,Content,United Kingdom,79,Active,,15,54,3,0
+C0110,2024-12-03,Pro,Content,United States,79,Active,,32,71,3,2
+C0111,2025-06-14,Pro,Content,Canada,79,Active,,44,79,4,2
+C0112,2025-03-23,Starter,Organic Search,United Kingdom,29,Churned,2025-09-21,38,79,5,10
+C0113,2025-07-06,Pro,Paid Search,Singapore,79,Active,,27,100,4,2
+C0114,2024-02-13,Starter,Paid Search,India,29,Active,,28,35,2,5
+C0115,2025-02-15,Pro,Social,Canada,79,Active,,4,16,3,2
+C0116,2024-01-20,Starter,Social,Germany,29,Churned,2025-01-19,38,40,7,7
+C0117,2025-11-15,Pro,Organic Search,India,79,Active,,41,86,6,9
+C0118,2025-02-16,Business,Organic Search,Canada,149,Churned,2026-11-17,32,9,0,5
+C0119,2025-06-11,Pro,Content,India,79,Churned,2026-08-11,13,56,1,3
+C0120,2025-12-16,Pro,Content,United States,79,Active,,10,27,3,3
+C0121,2025-11-26,Starter,Referral,Singapore,29,Active,,19,41,6,5
+C0122,2025-02-18,Starter,Referral,Germany,29,Churned,2025-05-20,33,0,7,7
+C0123,2024-01-12,Starter,Partner,United States,29,Active,,8,74,7,1
+C0124,2024-09-16,Starter,Partner,India,29,Active,,32,39,7,6
+C0125,2025-08-26,Business,Organic Search,Singapore,149,Active,,24,27,7,9
+C0126,2024-02-12,Pro,Partner,United Kingdom,79,Churned,2024-06-12,27,33,0,3
+C0127,2024-03-08,Starter,Partner,United Kingdom,29,Active,,33,41,3,4
+C0128,2024-03-03,Business,Partner,Germany,149,Churned,2024-12-01,29,97,4,7
+C0129,2024-03-26,Pro,Content,United Kingdom,79,Active,,21,31,3,0
+C0130,2024-12-14,Starter,Partner,Canada,29,Churned,2026-06-14,27,87,7,5
+C0131,2025-06-21,Business,Content,United Kingdom,149,Churned,2026-04-21,42,62,1,2
+C0132,2024-12-04,Pro,Social,Singapore,79,Active,,44,73,0,3
+C0133,2025-02-18,Business,Referral,Australia,149,Churned,2026-06-20,7,47,7,9
+C0134,2024-12-03,Starter,Referral,Australia,29,Active,,28,45,0,1
+C0135,2025-06-02,Starter,Social,Australia,29,Active,,35,16,5,10
+C0136,2024-08-19,Pro,Organic Search,Australia,79,Active,,28,31,5,6
+C0137,2025-03-27,Business,Partner,United States,149,Active,,4,7,6,7
+C0138,2024-06-14,Starter,Content,Australia,29,Active,,24,38,5,2
+C0139,2024-03-07,Starter,Social,Canada,29,Active,,14,58,5,2
+C0140,2025-08-17,Business,Content,Australia,149,Active,,27,61,6,9
+C0141,2024-07-01,Starter,Social,Australia,29,Churned,2026-03-01,41,40,6,10
+C0142,2024-09-02,Business,Paid Search,United Kingdom,149,Active,,28,92,3,5
+C0143,2024-07-01,Business,Organic Search,United States,149,Churned,2024-11-30,19,77,1,6
+C0144,2025-11-22,Pro,Social,Singapore,79,Churned,2026-09-22,44,9,6,1
+C0145,2024-05-14,Pro,Referral,Germany,79,Churned,2024-10-13,15,90,5,10
+C0146,2025-09-02,Business,Organic Search,Germany,149,Churned,2026-09-02,20,74,2,0
+C0147,2025-04-19,Pro,Social,Singapore,79,Active,,42,45,5,0
+C0148,2024-07-07,Starter,Social,India,29,Churned,2025-07-07,28,15,4,3
+C0149,2024-01-08,Starter,Social,Singapore,29,Churned,2026-02-06,11,20,5,3
+C0150,2025-04-20,Pro,Organic Search,United States,79,Churned,2026-07-20,31,67,2,3
+C0151,2025-02-20,Pro,Referral,Germany,79,Churned,2026-04-22,23,46,6,10
+C0152,2024-08-20,Pro,Social,United Kingdom,79,Active,,41,26,4,6
+C0153,2025-12-22,Business,Organic Search,Australia,149,Churned,2026-10-22,25,67,6,4
+C0154,2024-11-13,Pro,Content,Australia,79,Churned,2026-08-14,20,26,7,5
+C0155,2025-03-13,Pro,Content,United States,79,Active,,33,67,6,5
+C0156,2025-01-25,Pro,Content,Australia,79,Active,,23,12,5,3
+C0157,2025-01-03,Business,Organic Search,Germany,149,Churned,2026-04-04,36,93,0,8
+C0158,2025-06-12,Pro,Organic Search,Canada,79,Active,,29,98,5,10
+C0159,2024-06-01,Starter,Paid Search,Canada,29,Churned,2026-07-01,8,85,0,1
+C0160,2024-04-15,Starter,Content,United Kingdom,29,Active,,10,70,6,5
+C0161,2024-10-20,Starter,Referral,United Kingdom,29,Churned,2025-07-20,18,88,0,8
+C0162,2024-04-06,Pro,Social,Germany,79,Churned,2026-09-05,36,45,1,4
+C0163,2024-06-15,Starter,Paid Search,Canada,29,Active,,27,82,1,4
+C0164,2024-10-21,Pro,Paid Search,United States,79,Active,,34,83,3,8
+C0165,2025-03-20,Pro,Organic Search,United Kingdom,79,Active,,10,28,2,4
+C0166,2025-01-16,Starter,Paid Search,Singapore,29,Active,,5,11,5,0
+C0167,2024-10-18,Business,Social,Singapore,149,Active,,28,75,6,1
+C0168,2025-12-05,Starter,Content,United Kingdom,29,Active,,5,43,3,4
+C0169,2024-04-04,Starter,Content,Canada,29,Churned,2026-04-04,7,53,3,3
+C0170,2025-01-22,Business,Social,India,149,Active,,9,7,1,1
+C0171,2024-10-08,Starter,Referral,United States,29,Active,,15,64,3,9
+C0172,2024-09-15,Starter,Social,Germany,29,Churned,2025-02-14,3,23,3,2
+C0173,2025-05-09,Starter,Organic Search,Australia,29,Active,,13,23,2,10
+C0174,2025-07-08,Starter,Content,Australia,29,Churned,2025-08-07,32,95,5,9
+C0175,2024-08-19,Pro,Social,India,79,Churned,2025-03-20,25,3,7,9
+C0176,2024-04-06,Business,Organic Search,Australia,149,Active,,22,84,5,8
+C0177,2025-09-14,Business,Paid Search,Canada,149,Active,,35,13,7,8
+C0178,2024-09-06,Starter,Organic Search,Canada,29,Churned,2025-06-06,33,68,0,4
+C0179,2025-03-20,Starter,Partner,United Kingdom,29,Churned,2025-06-19,8,96,1,1
+C0180,2024-04-25,Pro,Referral,Canada,79,Churned,2024-06-24,21,37,0,8
+C0181,2024-01-08,Pro,Social,Canada,79,Churned,2025-07-08,37,9,0,2
+C0182,2024-07-03,Business,Content,Australia,149,Churned,2026-06-03,1,77,5,3
+C0183,2024-01-11,Pro,Organic Search,United States,79,Active,,11,12,2,5
+C0184,2024-06-18,Business,Social,India,149,Churned,2025-06-18,14,12,4,5
+C0185,2025-08-25,Pro,Content,Australia,79,Churned,2025-09-24,32,70,1,1
+C0186,2025-09-09,Starter,Paid Search,Germany,29,Churned,2026-04-10,21,96,6,2
+C0187,2025-05-07,Pro,Referral,Australia,79,Active,,27,11,1,2
+C0188,2025-12-07,Business,Social,Canada,149,Active,,17,68,3,9
+C0189,2024-08-14,Starter,Organic Search,Australia,29,Churned,2025-07-14,9,69,2,1
+C0190,2025-06-23,Pro,Partner,Australia,79,Active,,24,98,5,7
+C0191,2025-02-23,Pro,Referral,Singapore,79,Churned,2025-05-25,21,62,7,8
+C0192,2025-12-20,Pro,Referral,Australia,79,Active,,39,39,7,6
+C0193,2024-02-22,Starter,Social,Canada,29,Active,,2,54,5,10
+C0194,2025-11-05,Business,Paid Search,India,149,Active,,13,28,7,1
+C0195,2025-07-24,Pro,Referral,Canada,79,Active,,27,80,0,6
+C0196,2025-10-09,Pro,Content,Germany,79,Churned,2026-03-10,32,99,6,0
+C0197,2024-12-18,Starter,Content,Singapore,29,Churned,2026-03-19,30,97,2,3
+C0198,2024-12-16,Starter,Content,United Kingdom,29,Active,,4,65,0,2
+C0199,2024-12-09,Business,Organic Search,Singapore,149,Churned,2026-05-10,19,5,4,4
+C0200,2025-07-23,Pro,Partner,India,79,Active,,9,79,3,9
+C0201,2024-11-24,Pro,Social,United States,79,Active,,4,61,6,9
+C0202,2024-01-11,Business,Organic Search,Singapore,149,Active,,5,89,1,6
+C0203,2024-12-20,Pro,Content,Germany,79,Churned,2025-12-20,27,65,1,9
+C0204,2024-06-14,Pro,Organic Search,Australia,79,Active,,8,78,6,3
+C0205,2024-03-25,Business,Content,Singapore,149,Churned,2025-01-23,17,15,1,7
+C0206,2024-05-23,Business,Referral,United States,149,Active,,33,48,0,4
+C0207,2024-03-15,Pro,Organic Search,Canada,79,Active,,36,7,0,7
+C0208,2025-07-22,Starter,Content,United Kingdom,29,Active,,10,61,4,5
+C0209,2024-02-25,Pro,Partner,Germany,79,Active,,37,41,6,7
+C0210,2025-08-12,Pro,Content,United States,79,Active,,20,4,0,6
+C0211,2025-10-08,Starter,Partner,United Kingdom,29,Active,,3,56,2,1
+C0212,2024-12-14,Pro,Social,Australia,79,Churned,2026-09-14,29,41,6,1
+C0213,2024-03-11,Business,Referral,Canada,149,Churned,2024-10-10,5,94,1,5
+C0214,2025-11-01,Pro,Social,United Kingdom,79,Active,,43,39,1,1
+C0215,2025-08-23,Business,Partner,Canada,149,Active,,19,15,0,1
+C0216,2024-04-24,Business,Social,India,149,Active,,28,77,4,4
+C0217,2025-05-04,Starter,Social,United States,29,Active,,42,64,2,9
+C0218,2025-03-19,Starter,Organic Search,United Kingdom,29,Churned,2025-11-17,44,28,7,2
+C0219,2025-12-12,Business,Partner,Singapore,149,Active,,5,56,2,1
+C0220,2025-05-11,Starter,Referral,Germany,29,Active,,15,58,2,3
+C0221,2024-01-26,Pro,Content,United Kingdom,79,Active,,3,65,3,9
+C0222,2025-04-02,Business,Social,United States,149,Active,,23,83,5,2
+C0223,2024-09-09,Pro,Organic Search,United States,79,Active,,2,13,4,7
+C0224,2025-02-27,Starter,Referral,United Kingdom,29,Churned,2026-03-29,2,41,0,1
+C0225,2025-01-07,Starter,Paid Search,Australia,29,Active,,39,67,4,8
+C0226,2025-04-09,Starter,Social,United Kingdom,29,Churned,2026-09-08,18,33,5,2
+C0227,2024-07-07,Pro,Content,United States,79,Active,,5,0,2,2
+C0228,2025-11-24,Pro,Partner,United Kingdom,79,Active,,41,50,6,1
+C0229,2025-08-24,Business,Social,India,149,Churned,2026-01-23,30,42,2,2
+C0230,2024-01-21,Starter,Referral,United States,29,Active,,24,46,3,3
+C0231,2024-05-20,Business,Organic Search,Germany,149,Active,,38,29,5,6
+C0232,2024-03-03,Business,Content,United Kingdom,149,Active,,29,82,0,10
+C0233,2024-01-13,Business,Referral,United Kingdom,149,Churned,2024-04-13,23,75,2,3
+C0234,2025-08-09,Pro,Content,Singapore,79,Active,,4,95,1,3
+C0235,2024-10-20,Pro,Paid Search,Singapore,79,Active,,3,76,7,7
+C0236,2024-06-14,Business,Organic Search,Singapore,149,Churned,2025-06-14,24,82,5,6
+C0237,2025-12-22,Starter,Organic Search,United States,29,Active,,16,87,0,9
+C0238,2025-05-08,Pro,Social,United Kingdom,79,Active,,22,94,1,5
+C0239,2025-10-11,Starter,Organic Search,Canada,29,Churned,2026-03-12,42,92,4,9
+C0240,2025-04-27,Pro,Partner,Canada,79,Churned,2026-01-25,31,63,7,2
+C0241,2025-11-04,Starter,Social,Australia,29,Churned,2026-02-03,27,39,7,8
+C0242,2025-12-13,Pro,Social,Australia,79,Active,,30,18,7,10
+C0243,2025-08-12,Starter,Content,United Kingdom,29,Active,,19,69,3,2
+C0244,2024-05-01,Business,Referral,Australia,149,Churned,2024-05-31,38,12,2,2
+C0245,2025-11-17,Starter,Content,Germany,29,Active,,11,63,4,1
+C0246,2025-08-06,Starter,Organic Search,Germany,29,Churned,2026-04-06,6,93,3,6
+C0247,2025-09-22,Pro,Referral,Singapore,79,Active,,32,37,0,10
+C0248,2024-10-02,Business,Social,India,149,Active,,11,53,6,9
+C0249,2024-04-14,Starter,Partner,Singapore,29,Active,,26,79,7,1
+C0250,2025-05-26,Pro,Social,India,79,Active,,3,3,1,4
+C0251,2025-02-26,Starter,Paid Search,Canada,29,Churned,2026-02-26,36,77,0,10
+C0252,2024-04-03,Business,Paid Search,United Kingdom,149,Active,,3,89,3,5
+C0253,2024-07-18,Pro,Social,Canada,79,Active,,23,0,7,9
+C0254,2024-09-17,Pro,Referral,United States,79,Active,,31,87,1,4
+C0255,2025-04-22,Business,Organic Search,Singapore,149,Active,,37,95,7,0
+C0256,2024-03-16,Starter,Partner,Australia,29,Active,,16,12,0,5
+C0257,2024-07-18,Business,Paid Search,United Kingdom,149,Active,,41,93,1,9
+C0258,2024-05-21,Pro,Partner,Canada,79,Churned,2025-01-19,30,15,2,5
+C0259,2025-01-10,Pro,Content,India,79,Churned,2025-07-11,19,23,4,3
+C0260,2025-11-11,Business,Organic Search,Singapore,149,Active,,11,48,0,1
+C0261,2024-05-23,Pro,Paid Search,Canada,79,Churned,2024-07-22,13,65,1,10
+C0262,2025-11-15,Starter,Paid Search,Canada,29,Active,,20,5,1,4
+C0263,2025-03-02,Pro,Content,United Kingdom,79,Active,,17,40,2,5
+C0264,2024-07-06,Pro,Content,Canada,79,Active,,41,63,2,3
+C0265,2025-03-20,Business,Content,United Kingdom,149,Churned,2026-08-19,3,24,7,0
+C0266,2025-01-03,Business,Content,India,149,Churned,2025-08-04,31,65,3,8
+C0267,2025-01-11,Starter,Partner,Australia,29,Churned,2025-10-11,15,33,5,8
+C0268,2024-08-26,Starter,Content,United Kingdom,29,Churned,2026-11-25,40,2,3,1
+C0269,2025-09-24,Business,Partner,Australia,149,Active,,0,35,1,7
+C0270,2024-04-04,Business,Paid Search,Australia,149,Churned,2026-05-04,30,73,2,4
+C0271,2024-02-19,Starter,Referral,Singapore,29,Active,,18,93,7,8
+C0272,2024-01-16,Business,Partner,India,149,Churned,2024-09-15,42,64,4,6
+C0273,2025-11-02,Pro,Partner,United States,79,Active,,42,45,4,9
+C0274,2024-12-07,Starter,Content,Canada,29,Churned,2025-12-07,27,39,6,7
+C0275,2025-10-17,Business,Organic Search,India,149,Churned,2026-09-16,13,2,6,8
+C0276,2024-03-03,Pro,Organic Search,United States,79,Active,,10,74,4,5
+C0277,2025-03-16,Pro,Partner,India,79,Active,,42,73,6,5
+C0278,2024-06-09,Starter,Referral,Australia,29,Active,,25,58,1,7
+C0279,2025-09-23,Pro,Paid Search,United States,79,Active,,25,25,0,5
+C0280,2025-03-19,Business,Referral,United States,149,Active,,38,85,7,10
+C0281,2024-09-03,Business,Organic Search,Australia,149,Active,,0,48,2,3
+C0282,2024-11-13,Starter,Paid Search,United Kingdom,29,Active,,23,94,1,4
+C0283,2024-07-03,Business,Referral,United States,149,Active,,32,65,3,5
+C0284,2024-04-07,Starter,Content,Canada,29,Active,,11,27,5,9
+C0285,2024-12-08,Starter,Referral,United Kingdom,29,Churned,2025-05-09,15,54,0,0
+C0286,2024-02-25,Starter,Paid Search,United Kingdom,29,Churned,2026-11-25,40,29,3,3
+C0287,2025-11-15,Business,Social,United States,149,Active,,4,14,7,2
+C0288,2024-12-08,Starter,Paid Search,India,29,Churned,2025-04-08,22,71,5,2
+C0289,2025-10-13,Pro,Social,Germany,79,Active,,37,13,4,3
+C0290,2024-05-23,Pro,Partner,Australia,79,Churned,2026-05-23,29,13,4,1
+C0291,2024-12-02,Starter,Content,Germany,29,Active,,19,67,2,2
+C0292,2024-04-26,Business,Content,India,149,Active,,42,8,6,0
+C0293,2025-08-18,Pro,Content,United States,79,Active,,29,69,0,6
+C0294,2024-12-24,Pro,Partner,Australia,79,Active,,35,90,3,4
+C0295,2024-07-19,Business,Content,United Kingdom,149,Active,,40,76,3,9
+C0296,2024-08-06,Starter,Organic Search,India,29,Active,,17,99,5,3
+C0297,2024-11-24,Pro,Social,United States,79,Active,,31,30,4,8
+C0298,2025-09-19,Starter,Referral,Canada,29,Active,,36,17,7,2
+C0299,2025-09-07,Pro,Content,Singapore,79,Active,,14,95,5,9
+C0300,2025-09-26,Pro,Social,Australia,79,Active,,26,26,3,10
+C0301,2024-08-22,Pro,Referral,United States,79,Active,,40,63,2,5
+C0302,2024-05-07,Starter,Partner,United Kingdom,29,Active,,14,16,7,3
+C0303,2024-01-26,Starter,Organic Search,United Kingdom,29,Churned,2024-09-25,21,59,2,8
+C0304,2025-10-17,Starter,Partner,India,29,Churned,2026-05-18,5,27,0,0
+C0305,2024-12-09,Business,Paid Search,United States,149,Churned,2026-06-09,38,27,7,1
+C0306,2025-01-07,Business,Social,United Kingdom,149,Churned,2025-02-06,22,37,5,9
+C0307,2024-07-13,Business,Partner,Germany,149,Active,,27,14,6,7
+C0308,2025-09-23,Starter,Paid Search,Canada,29,Active,,27,82,5,2
+C0309,2025-05-21,Business,Referral,United Kingdom,149,Active,,24,61,0,8
+C0310,2025-01-12,Business,Content,Singapore,149,Active,,12,16,7,3
+C0311,2024-12-06,Business,Social,United Kingdom,149,Churned,2025-08-06,15,72,4,0
+C0312,2025-01-15,Pro,Referral,Germany,79,Churned,2026-06-16,21,6,0,10
+C0313,2025-08-20,Pro,Social,United States,79,Active,,14,65,7,5
+C0314,2025-01-19,Starter,Content,United Kingdom,29,Active,,38,19,0,6
+C0315,2024-04-03,Business,Organic Search,Australia,149,Active,,7,20,6,2
+C0316,2024-05-04,Business,Partner,Canada,149,Active,,32,81,4,5
+C0317,2024-02-18,Starter,Organic Search,Canada,29,Churned,2025-01-17,31,64,1,2
+C0318,2024-05-11,Business,Partner,Canada,149,Active,,30,29,4,2
+C0319,2025-06-25,Business,Paid Search,United States,149,Active,,20,30,4,7
+C0320,2025-05-03,Starter,Paid Search,United States,29,Active,,36,86,2,8
+C0321,2024-02-23,Starter,Partner,India,29,Active,,39,64,2,6
+C0322,2024-03-17,Pro,Social,Singapore,79,Churned,2025-01-15,4,100,4,0
+C0323,2025-10-14,Business,Social,Singapore,149,Active,,21,64,2,9
+C0324,2025-08-21,Business,Organic Search,Canada,149,Active,,39,97,0,5
+C0325,2025-09-24,Pro,Paid Search,United States,79,Churned,2026-06-24,29,96,7,10
+C0326,2024-01-21,Pro,Content,Germany,79,Churned,2026-09-21,39,32,1,10
+C0327,2025-01-16,Business,Social,Germany,149,Active,,35,92,6,3
+C0328,2025-01-21,Pro,Content,Singapore,79,Active,,14,23,5,5
+C0329,2025-12-01,Business,Partner,United States,149,Active,,38,97,6,3
+C0330,2024-03-16,Pro,Partner,United States,79,Churned,2025-02-13,18,7,1,4
+C0331,2024-06-11,Business,Organic Search,Singapore,149,Active,,35,79,2,7
+C0332,2025-06-11,Starter,Partner,India,29,Active,,27,70,1,4
+C0333,2024-07-17,Starter,Content,Australia,29,Churned,2026-05-17,2,48,7,10
+C0334,2024-06-10,Pro,Content,Germany,79,Churned,2026-08-10,6,43,3,0
+C0335,2024-10-11,Pro,Organic Search,Singapore,79,Active,,22,47,0,8
+C0336,2024-09-22,Business,Organic Search,Singapore,149,Active,,41,1,4,1
+C0337,2024-10-21,Starter,Paid Search,Singapore,29,Active,,13,73,2,10
+C0338,2024-10-20,Business,Social,Germany,149,Churned,2025-06-20,36,55,5,5
+C0339,2024-03-20,Pro,Paid Search,Germany,79,Churned,2025-04-19,22,50,2,3
+C0340,2025-07-16,Business,Paid Search,United States,149,Churned,2026-07-16,32,0,4,9
+C0341,2025-02-24,Business,Paid Search,Germany,149,Active,,13,59,5,10
+C0342,2025-05-03,Starter,Content,India,29,Active,,43,18,2,0
+C0343,2024-12-02,Business,Referral,United States,149,Churned,2026-07-03,35,47,1,2
+C0344,2025-01-18,Pro,Content,United States,79,Active,,13,41,3,0
+C0345,2025-02-23,Pro,Paid Search,Canada,79,Active,,13,77,1,4
+C0346,2024-07-26,Business,Social,United Kingdom,149,Churned,2026-01-24,16,69,4,8
+C0347,2024-05-03,Starter,Organic Search,Singapore,29,Churned,2025-06-02,28,43,6,7
+C0348,2025-05-09,Starter,Partner,United States,29,Active,,29,73,5,6
+C0349,2025-06-15,Starter,Partner,United States,29,Churned,2026-11-14,41,15,3,4
+C0350,2024-10-02,Pro,Organic Search,United Kingdom,79,Churned,2024-12-01,11,59,3,4
+C0351,2024-03-14,Starter,Paid Search,Canada,29,Churned,2026-04-13,13,10,2,8
+C0352,2025-09-25,Business,Organic Search,Germany,149,Active,,7,90,7,10
+C0353,2025-05-22,Pro,Partner,United States,79,Active,,8,54,2,9
+C0354,2025-03-07,Pro,Social,Singapore,79,Churned,2026-01-05,25,60,1,8
+C0355,2024-01-20,Business,Content,India,149,Churned,2025-11-19,21,67,5,8
+C0356,2025-12-21,Starter,Referral,United Kingdom,29,Active,,18,83,4,10
+C0357,2024-06-15,Starter,Referral,Germany,29,Churned,2025-11-14,14,17,4,3
+C0358,2025-12-05,Pro,Social,Germany,79,Active,,19,37,5,1
+C0359,2025-05-19,Pro,Partner,United Kingdom,79,Active,,44,18,5,6
+C0360,2024-04-12,Pro,Content,Germany,79,Churned,2026-05-12,10,15,0,7
+C0361,2024-05-27,Business,Content,India,149,Active,,8,69,3,1
+C0362,2025-09-26,Pro,Partner,United Kingdom,79,Churned,2026-01-25,5,69,0,1
+C0363,2025-04-26,Starter,Paid Search,Australia,29,Churned,2026-05-26,44,49,4,9
+C0364,2025-03-25,Business,Referral,United States,149,Active,,15,16,7,9
+C0365,2024-10-05,Starter,Social,United States,29,Churned,2025-07-05,9,52,5,5
+C0366,2025-04-07,Starter,Social,Canada,29,Active,,10,21,6,1
+C0367,2024-12-09,Starter,Content,India,29,Active,,13,97,6,0
+C0368,2025-06-15,Starter,Content,India,29,Churned,2025-07-15,19,38,2,6
+C0369,2024-02-04,Business,Paid Search,India,149,Active,,41,48,6,5
+C0370,2024-04-04,Starter,Paid Search,Germany,29,Churned,2026-06-04,44,69,1,6
+C0371,2025-11-27,Starter,Content,Australia,29,Churned,2026-02-26,12,82,4,6
+C0372,2024-05-19,Business,Paid Search,United Kingdom,149,Churned,2025-03-19,20,95,5,0
+C0373,2024-04-15,Pro,Paid Search,Australia,79,Churned,2025-03-15,16,97,1,6
+C0374,2025-02-21,Pro,Content,United Kingdom,79,Active,,26,28,7,6
+C0375,2024-04-04,Pro,Organic Search,Canada,79,Churned,2024-06-03,28,100,1,3
+C0376,2025-11-20,Pro,Partner,India,79,Churned,2026-07-21,44,96,6,5
+C0377,2024-11-02,Business,Social,Singapore,149,Churned,2026-05-03,20,80,5,10
+C0378,2025-06-17,Pro,Content,Singapore,79,Active,,3,5,0,1
+C0379,2024-02-26,Business,Content,Germany,149,Churned,2025-03-27,41,87,1,0
+C0380,2024-02-18,Starter,Content,Germany,29,Active,,1,21,3,9
+C0381,2025-03-19,Starter,Partner,Canada,29,Active,,32,79,2,4
+C0382,2024-06-20,Starter,Referral,Germany,29,Churned,2026-03-21,28,29,0,9
+C0383,2024-11-14,Pro,Partner,United Kingdom,79,Churned,2026-03-16,17,47,2,3
+C0384,2025-01-08,Pro,Organic Search,Germany,79,Active,,9,90,5,5
+C0385,2024-03-04,Business,Paid Search,Singapore,149,Active,,27,89,7,8
+C0386,2025-05-04,Starter,Organic Search,United Kingdom,29,Churned,2026-10-03,13,91,2,3
+C0387,2024-07-26,Pro,Content,Germany,79,Active,,13,0,1,10
+C0388,2024-12-25,Starter,Organic Search,Singapore,29,Churned,2026-03-26,8,14,6,8
+C0389,2025-06-04,Pro,Content,Canada,79,Churned,2025-09-03,16,12,6,10
+C0390,2025-10-03,Pro,Paid Search,Canada,79,Active,,23,25,2,4
+C0391,2024-08-16,Pro,Referral,Germany,79,Churned,2025-08-16,37,20,7,5
+C0392,2025-11-09,Starter,Content,Singapore,29,Active,,20,27,7,1
+C0393,2025-03-01,Starter,Content,Germany,29,Active,,19,52,7,2
+C0394,2025-01-03,Business,Social,Canada,149,Active,,29,34,3,6
+C0395,2025-09-25,Pro,Partner,Canada,79,Churned,2026-08-25,11,70,2,7
+C0396,2024-07-08,Starter,Organic Search,Australia,29,Churned,2025-07-08,22,26,5,2
+C0397,2024-09-12,Business,Referral,United Kingdom,149,Churned,2025-04-13,12,89,1,10
+C0398,2024-02-21,Business,Social,Singapore,149,Churned,2024-12-21,21,84,4,5
+C0399,2024-09-17,Business,Content,United Kingdom,149,Active,,16,45,0,10
+C0400,2024-11-23,Business,Partner,United Kingdom,149,Churned,2025-03-24,25,60,4,6
+C0401,2024-11-24,Pro,Social,United States,79,Active,,10,10,6,3
+C0402,2024-06-09,Starter,Partner,United States,29,Churned,2025-05-09,37,28,6,4
+C0403,2024-12-05,Business,Content,Germany,149,Active,,16,29,3,9
+C0404,2024-03-21,Business,Paid Search,United Kingdom,149,Churned,2024-12-19,33,54,4,1
+C0405,2025-03-15,Pro,Social,United Kingdom,79,Churned,2025-06-14,25,34,4,10
+C0406,2024-11-25,Pro,Organic Search,Canada,79,Churned,2026-07-26,37,3,5,5
+C0407,2024-03-11,Pro,Paid Search,United States,79,Churned,2025-09-09,8,10,4,10
+C0408,2024-12-19,Pro,Paid Search,Australia,79,Churned,2025-03-20,27,32,4,3
+C0409,2024-02-02,Pro,Partner,Australia,79,Churned,2024-09-02,26,12,6,6
+C0410,2025-10-21,Business,Content,Australia,149,Active,,23,72,4,8
+C0411,2024-06-09,Business,Partner,India,149,Active,,38,68,0,1
+C0412,2024-05-13,Business,Paid Search,India,149,Churned,2026-10-12,34,46,7,5
+C0413,2025-10-05,Starter,Content,Germany,29,Churned,2026-03-06,30,62,5,4
+C0414,2025-12-11,Pro,Referral,Australia,79,Churned,2026-08-11,8,22,5,5
+C0415,2024-05-20,Business,Paid Search,United Kingdom,149,Churned,2024-07-19,22,56,5,4
+C0416,2025-04-02,Starter,Content,Australia,29,Active,,14,100,6,6
+C0417,2024-12-08,Business,Paid Search,Germany,149,Churned,2026-03-09,30,74,1,3
+C0418,2024-05-21,Pro,Organic Search,United States,79,Active,,19,23,1,7
+C0419,2024-08-06,Starter,Partner,Germany,29,Churned,2025-04-06,40,42,5,4
+C0420,2025-03-22,Starter,Paid Search,India,29,Active,,0,5,4,9
+C0421,2025-11-26,Starter,Referral,United States,29,Active,,36,58,2,6
+C0422,2025-09-13,Starter,Partner,Canada,29,Active,,7,8,5,10
+C0423,2025-04-01,Starter,Partner,Singapore,29,Churned,2026-05-01,38,57,7,0
+C0424,2025-09-18,Pro,Partner,United Kingdom,79,Active,,4,20,3,4
+C0425,2024-01-14,Business,Content,Australia,149,Churned,2026-06-14,36,93,1,6
+C0426,2025-10-05,Business,Organic Search,United Kingdom,149,Churned,2026-05-06,33,18,0,0
+C0427,2025-09-09,Starter,Social,Germany,29,Churned,2025-12-09,31,70,2,5
+C0428,2025-08-08,Pro,Organic Search,Germany,79,Active,,24,11,3,9
+C0429,2024-07-17,Starter,Paid Search,United States,29,Active,,17,29,7,1
+C0430,2024-05-16,Starter,Content,India,29,Active,,13,17,7,1
+C0431,2024-03-13,Pro,Partner,Canada,79,Active,,4,83,4,10
+C0432,2025-12-21,Starter,Organic Search,Australia,29,Churned,2026-06-21,34,9,3,8
+C0433,2024-06-09,Starter,Organic Search,India,29,Churned,2025-07-09,18,83,7,6
+C0434,2025-07-12,Starter,Partner,Australia,29,Active,,14,43,3,6
+C0435,2024-06-08,Business,Partner,Australia,149,Churned,2024-07-08,34,76,7,0
+C0436,2024-11-03,Starter,Referral,United Kingdom,29,Active,,39,56,6,10
+C0437,2024-09-18,Starter,Paid Search,Canada,29,Active,,33,80,3,2
+C0438,2025-05-05,Starter,Organic Search,United Kingdom,29,Churned,2025-11-03,6,53,4,1
+C0439,2025-03-15,Starter,Organic Search,Australia,29,Churned,2026-03-15,15,27,6,5
+C0440,2025-02-17,Business,Referral,Germany,149,Active,,23,6,3,0
+C0441,2025-01-20,Starter,Social,United States,29,Active,,7,0,4,1
+C0442,2025-08-08,Business,Paid Search,United States,149,Active,,32,51,2,2
+C0443,2025-08-02,Business,Social,United States,149,Active,,44,9,5,8
+C0444,2025-08-08,Business,Referral,Singapore,149,Churned,2026-01-07,30,59,0,9
+C0445,2024-02-12,Starter,Referral,Singapore,29,Active,,15,76,0,9
+C0446,2025-01-25,Pro,Referral,India,79,Churned,2025-03-26,42,99,1,10
+C0447,2024-10-25,Starter,Organic Search,Australia,29,Churned,2025-01-24,30,32,5,7
+C0448,2024-03-09,Starter,Organic Search,United Kingdom,29,Active,,10,31,4,4
+C0449,2025-07-14,Business,Content,India,149,Active,,5,34,4,7
+C0450,2025-12-04,Starter,Referral,India,29,Churned,2026-04-04,24,22,1,10
+C0451,2024-10-17,Starter,Referral,India,29,Churned,2026-09-17,30,29,4,2
+C0452,2024-12-02,Business,Organic Search,India,149,Churned,2025-09-01,7,30,3,3
+C0453,2024-07-22,Starter,Content,India,29,Active,,6,55,5,3
+C0454,2025-12-13,Starter,Paid Search,Australia,29,Active,,39,83,0,0
+C0455,2025-08-23,Starter,Content,United States,29,Churned,2025-12-22,34,22,3,1
+C0456,2024-04-08,Starter,Content,United States,29,Active,,27,14,3,9
+C0457,2025-08-15,Pro,Partner,Canada,79,Churned,2026-11-14,11,17,2,8
+C0458,2024-01-09,Pro,Social,India,79,Active,,44,68,2,3
+C0459,2024-11-05,Starter,Paid Search,Australia,29,Churned,2026-08-06,4,98,4,9
+C0460,2024-04-15,Business,Partner,Germany,149,Churned,2025-02-13,3,23,3,5
+C0461,2024-10-26,Business,Paid Search,Australia,149,Active,,27,85,7,5
+C0462,2024-12-02,Starter,Paid Search,Australia,29,Active,,25,11,6,5
+C0463,2024-12-15,Pro,Content,India,79,Active,,0,82,1,8
+C0464,2024-12-03,Starter,Organic Search,Canada,29,Active,,26,36,5,3
+C0465,2024-11-19,Starter,Content,United Kingdom,29,Churned,2026-04-20,1,98,2,5
+C0466,2024-05-25,Starter,Partner,Canada,29,Churned,2026-07-25,39,22,0,4
+C0467,2024-01-22,Starter,Referral,Germany,29,Churned,2024-10-21,6,96,4,0
+C0468,2024-03-21,Business,Social,Germany,149,Active,,29,14,5,8
+C0469,2025-07-07,Business,Paid Search,Canada,149,Active,,4,11,2,3
+C0470,2025-02-17,Starter,Social,United Kingdom,29,Churned,2026-09-18,1,91,3,8
+C0471,2025-06-21,Business,Organic Search,Canada,149,Churned,2025-11-20,33,81,3,9
+C0472,2025-06-02,Business,Paid Search,Germany,149,Active,,38,48,0,2
+C0473,2024-01-12,Business,Referral,United Kingdom,149,Churned,2025-03-13,6,89,0,10
+C0474,2024-01-22,Business,Organic Search,India,149,Churned,2025-04-22,11,93,6,2
+C0475,2025-10-02,Starter,Partner,Singapore,29,Active,,14,1,2,2
+C0476,2024-07-01,Starter,Organic Search,United Kingdom,29,Churned,2025-11-30,42,77,2,5
+C0477,2024-03-02,Starter,Organic Search,Australia,29,Churned,2024-10-31,16,44,1,5
+C0478,2025-04-03,Pro,Paid Search,United Kingdom,79,Active,,0,58,5,3
+C0479,2025-10-15,Business,Referral,India,149,Active,,17,47,6,0
+C0480,2025-06-24,Pro,Social,Canada,79,Active,,5,0,6,7
+C0481,2025-05-21,Starter,Referral,Canada,29,Active,,12,88,4,3
+C0482,2024-11-26,Starter,Content,United Kingdom,29,Active,,10,59,2,0
+C0483,2024-09-09,Business,Content,United Kingdom,149,Churned,2026-02-08,38,47,3,1
+C0484,2025-05-26,Starter,Referral,India,29,Active,,15,15,7,7
+C0485,2024-01-03,Pro,Partner,United States,79,Churned,2024-08-03,29,63,4,3
+C0486,2025-01-02,Pro,Content,Germany,79,Churned,2026-04-03,14,0,6,9
+C0487,2024-07-09,Pro,Organic Search,India,79,Active,,19,62,3,0
+C0488,2025-09-11,Pro,Paid Search,Australia,79,Churned,2026-11-11,26,5,3,10
+C0489,2025-04-27,Starter,Partner,Germany,29,Churned,2026-01-25,19,60,0,1
+C0490,2024-11-01,Pro,Social,Canada,79,Churned,2026-09-01,29,81,4,5
+C0491,2024-12-16,Starter,Partner,Singapore,29,Churned,2026-07-17,23,59,7,7
+C0492,2024-06-04,Pro,Partner,Singapore,79,Active,,12,63,4,0
+C0493,2024-07-20,Business,Partner,Australia,149,Active,,12,82,4,5
+C0494,2025-12-23,Pro,Partner,United States,79,Churned,2026-06-23,44,56,2,0
+C0495,2024-12-11,Business,Partner,Canada,149,Churned,2025-10-11,20,48,3,0
+C0496,2025-04-26,Business,Referral,Singapore,149,Active,,10,58,3,3
+C0497,2025-07-18,Pro,Paid Search,Australia,79,Churned,2025-11-16,4,89,7,0
+C0498,2024-10-20,Starter,Social,Canada,29,Churned,2026-06-20,4,43,2,1
+C0499,2024-06-26,Pro,Social,Singapore,79,Active,,3,92,5,10
+C0500,2024-08-04,Starter,Referral,Singapore,29,Churned,2025-03-05,33,97,5,7
+C0501,2025-01-21,Business,Referral,Singapore,149,Active,,16,22,6,5
+C0502,2024-01-16,Starter,Social,United States,29,Active,,25,84,3,1
+C0503,2025-11-26,Pro,Organic Search,Germany,79,Churned,2026-11-26,20,32,0,6
+C0504,2024-01-05,Business,Referral,India,149,Churned,2024-02-04,37,100,4,2
+C0505,2024-09-16,Starter,Organic Search,India,29,Active,,40,100,4,0
+C0506,2025-01-18,Pro,Content,United States,79,Churned,2025-09-18,23,45,5,9
+C0507,2024-03-21,Business,Partner,Australia,149,Churned,2025-10-20,8,6,0,4
+C0508,2024-02-12,Starter,Referral,Canada,29,Churned,2024-07-13,21,49,1,6
+C0509,2024-07-03,Pro,Paid Search,United Kingdom,79,Churned,2026-01-01,14,24,7,6
+C0510,2024-05-08,Business,Referral,Germany,149,Active,,37,78,7,0
+C0511,2025-06-09,Pro,Content,Germany,79,Active,,29,25,6,4
+C0512,2024-06-09,Starter,Partner,India,29,Active,,16,91,0,5
+C0513,2025-11-18,Pro,Social,Australia,79,Active,,34,77,5,7
+C0514,2025-04-23,Starter,Organic Search,Canada,29,Active,,27,6,7,2
+C0515,2025-05-08,Business,Organic Search,Germany,149,Active,,32,68,1,4
+C0516,2024-12-06,Pro,Organic Search,Germany,79,Churned,2026-04-07,41,16,6,2
+C0517,2024-01-04,Business,Partner,India,149,Churned,2025-05-05,23,8,0,4
+C0518,2024-03-25,Starter,Organic Search,Canada,29,Churned,2026-04-24,16,86,3,1
+C0519,2025-10-11,Pro,Partner,Singapore,79,Active,,31,22,6,9
+C0520,2025-04-12,Starter,Paid Search,United States,29,Active,,37,84,0,8
+C0521,2024-09-01,Starter,Content,United States,29,Churned,2025-10-01,44,77,5,0
+C0522,2025-12-12,Pro,Content,Australia,79,Active,,15,67,6,5
+C0523,2024-10-21,Business,Content,India,149,Churned,2025-09-20,19,21,6,2
+C0524,2025-06-13,Starter,Content,United Kingdom,29,Active,,18,51,7,0
+C0525,2025-12-26,Starter,Content,Australia,29,Churned,2026-11-25,37,53,1,9
+C0526,2025-11-14,Starter,Paid Search,United Kingdom,29,Active,,27,85,3,10
+C0527,2024-01-08,Pro,Paid Search,Singapore,79,Churned,2026-01-07,36,32,1,1
+C0528,2025-10-19,Starter,Paid Search,United States,29,Active,,5,75,1,4
+C0529,2025-07-24,Business,Social,Canada,149,Active,,39,44,7,1
+C0530,2025-03-01,Pro,Partner,United Kingdom,79,Active,,21,84,0,3
+C0531,2024-01-16,Business,Partner,United States,149,Active,,15,94,3,6
+C0532,2025-01-11,Starter,Referral,Canada,29,Active,,5,29,7,5
+C0533,2025-09-20,Business,Partner,United States,149,Churned,2026-04-21,26,20,1,2
+C0534,2024-04-07,Starter,Paid Search,Australia,29,Churned,2025-06-07,43,85,5,5
+C0535,2025-01-12,Business,Social,United States,149,Active,,42,72,6,4
+C0536,2024-11-07,Business,Organic Search,United Kingdom,149,Churned,2026-07-08,40,91,6,6
+C0537,2025-07-23,Business,Social,Canada,149,Active,,4,33,0,9
+C0538,2024-07-18,Pro,Content,Australia,79,Churned,2024-09-16,26,64,2,1
+C0539,2025-03-02,Pro,Partner,Singapore,79,Churned,2025-10-31,26,54,6,3
+C0540,2025-10-01,Starter,Social,Australia,29,Active,,7,83,0,6
+C0541,2024-06-13,Starter,Social,United States,29,Active,,9,15,4,1
+C0542,2025-04-19,Pro,Content,India,79,Churned,2026-02-17,19,47,0,5
+C0543,2024-04-05,Pro,Social,Germany,79,Churned,2026-06-05,37,31,5,6
+C0544,2024-06-09,Pro,Paid Search,United Kingdom,79,Active,,24,46,4,7
+C0545,2025-06-08,Pro,Partner,United States,79,Active,,39,34,4,2
+C0546,2024-02-09,Business,Content,United Kingdom,149,Active,,13,18,5,9
+C0547,2024-12-14,Pro,Paid Search,United States,79,Active,,28,84,6,3
+C0548,2024-09-13,Pro,Social,United Kingdom,79,Active,,19,20,0,4
+C0549,2024-04-08,Pro,Partner,United Kingdom,79,Churned,2024-09-07,36,67,3,2
+C0550,2025-01-18,Business,Content,Australia,149,Active,,28,54,5,10
+C0551,2025-10-08,Pro,Partner,Germany,79,Active,,5,19,2,3
+C0552,2025-09-03,Pro,Content,Germany,79,Churned,2026-03-04,11,0,3,1
+C0553,2024-09-16,Starter,Referral,Germany,29,Active,,29,78,7,5
+C0554,2025-08-12,Pro,Referral,United Kingdom,79,Churned,2026-11-11,40,23,1,10
+C0555,2024-12-07,Business,Content,Germany,149,Active,,3,80,1,5
+C0556,2025-11-12,Business,Paid Search,Germany,149,Active,,6,14,6,1
+C0557,2025-01-24,Pro,Partner,Singapore,79,Active,,18,63,6,8
+C0558,2024-07-04,Pro,Referral,Singapore,79,Active,,9,100,2,5
+C0559,2025-01-14,Pro,Paid Search,United Kingdom,79,Active,,42,27,3,8
+C0560,2024-02-10,Business,Social,Singapore,149,Active,,22,71,2,1
+C0561,2024-02-19,Business,Organic Search,India,149,Active,,43,74,2,10
+C0562,2024-12-17,Starter,Partner,United States,29,Active,,2,10,3,1
+C0563,2025-02-01,Starter,Organic Search,Singapore,29,Churned,2026-01-01,28,74,1,0
+C0564,2025-11-24,Pro,Social,India,79,Active,,38,38,5,1
+C0565,2024-10-19,Pro,Paid Search,Germany,79,Churned,2026-07-20,29,4,7,7
+C0566,2025-03-19,Pro,Paid Search,Germany,79,Active,,37,4,0,4
+C0567,2024-10-17,Pro,Paid Search,United States,79,Active,,2,79,0,7
+C0568,2025-09-08,Business,Referral,Canada,149,Churned,2025-10-08,21,79,4,8
+C0569,2024-10-14,Starter,Referral,Singapore,29,Active,,18,28,6,10
+C0570,2025-01-14,Starter,Partner,United Kingdom,29,Churned,2026-11-14,11,28,3,8
+C0571,2025-04-08,Starter,Social,United Kingdom,29,Active,,1,90,3,0
+C0572,2025-12-23,Starter,Organic Search,India,29,Active,,37,47,3,9
+C0573,2024-11-10,Business,Content,Canada,149,Active,,41,84,0,7
+C0574,2025-04-14,Business,Paid Search,United States,149,Churned,2025-08-13,41,2,5,3
+C0575,2025-02-06,Business,Social,Singapore,149,Active,,23,56,6,8
+C0576,2024-11-04,Business,Paid Search,Canada,149,Active,,19,87,1,1
+C0577,2024-09-11,Business,Content,Canada,149,Churned,2026-09-11,5,82,2,7
+C0578,2025-01-26,Pro,Paid Search,Australia,79,Active,,3,17,2,8
+C0579,2025-06-08,Starter,Content,Australia,29,Active,,6,26,1,1
+C0580,2025-11-21,Pro,Content,Canada,79,Churned,2026-01-20,20,83,4,8
+C0581,2024-10-16,Business,Paid Search,Germany,149,Active,,20,0,1,7
+C0582,2024-12-22,Starter,Social,United Kingdom,29,Churned,2026-03-23,4,86,4,0
+C0583,2025-09-10,Pro,Referral,Australia,79,Active,,20,64,5,5
+C0584,2024-05-03,Starter,Referral,Canada,29,Active,,15,3,1,9
+C0585,2024-02-17,Pro,Social,Canada,79,Churned,2025-08-17,31,93,5,10
+C0586,2025-01-06,Business,Partner,Australia,149,Churned,2026-11-06,16,45,2,6
+C0587,2025-02-06,Business,Organic Search,United Kingdom,149,Churned,2026-05-08,23,25,3,8
+C0588,2024-01-20,Pro,Social,United States,79,Churned,2025-11-19,15,7,5,8
+C0589,2025-11-21,Pro,Organic Search,Germany,79,Active,,33,25,0,9
+C0590,2024-06-09,Pro,Content,Canada,79,Churned,2025-08-09,15,0,7,3
+C0591,2024-10-21,Business,Content,Canada,149,Churned,2026-02-20,32,15,5,6
+C0592,2024-07-03,Starter,Paid Search,Australia,29,Churned,2025-01-01,22,36,1,5
+C0593,2024-02-05,Business,Referral,Canada,149,Churned,2025-05-06,22,74,2,2
+C0594,2025-07-12,Pro,Social,Canada,79,Churned,2026-04-11,30,11,4,3
+C0595,2024-10-09,Pro,Paid Search,Canada,79,Churned,2025-11-08,32,90,1,3
+C0596,2025-03-23,Starter,Social,Germany,29,Churned,2026-01-21,24,5,7,2
+C0597,2025-10-26,Business,Social,Canada,149,Active,,0,49,1,8
+C0598,2024-01-17,Business,Paid Search,Australia,149,Churned,2026-08-17,8,83,4,6
+C0599,2025-09-02,Starter,Organic Search,Canada,29,Churned,2026-07-03,36,90,6,7
+C0600,2024-06-19,Starter,Content,Australia,29,Churned,2026-05-20,41,18,2,10

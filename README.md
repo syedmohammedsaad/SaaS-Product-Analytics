@@ -8,9 +8,11 @@ The dashboard allows users to filter customers by subscription plan, acquisition
 
 > **Dataset disclosure:** The bundled 600-row customer dataset is synthetic and generated for demonstration. It is not company data, real customer behaviour or actual revenue. All reported metrics are calculated from this sample.
 
-## Live Dashboard
+## Project Links
 
-[Launch the interactive Streamlit dashboard](https://saas-appuct-analytics-danj8gxpdbtrwkpnzzfyvk.streamlit.app/)
+- **Live Dashboard:** [Open the interactive Streamlit app](https://saas-appuct-analytics-danj8gxpdbtrwkpnzzfyvk.streamlit.app/)
+- **Portfolio Website:** [Visit my portfolio](https://syedmohammedsaad.github.io)
+- **GitHub Repository:** [View the source code](https://github.com/syedmohammedsaad/SaaS-Product-Analytics)
 
 ## Skills Demonstrated
 
@@ -21,6 +23,17 @@ The dashboard allows users to filter customers by subscription plan, acquisition
 - **Streamlit:** Developing an interactive dashboard with filters, metric summaries and CSV export.
 - **Business Analytics:** Translating data into insights about acquisition channels, subscription plans, customer engagement and churn.
 - **Data Storytelling:** Presenting metrics, assumptions and analytical limitations in a recruiter-friendly project.
+
+## Topics Covered
+
+- SaaS subscription and customer analytics
+- Customer acquisition channel analysis
+- Subscription plan performance and revenue metrics
+- Customer churn analysis and segmentation
+- Product engagement and feature adoption
+- Signup trend and cohort-style analysis
+- KPI development using SQL and Power BI DAX
+- Interactive dashboard development and data storytelling
 
 ## Visualizations
 

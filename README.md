@@ -4,6 +4,9 @@ An end-to-end portfolio project exploring subscription health, acquisition, enga
 
 > **Dataset disclosure:** The bundled 600-row customer dataset is synthetic, generated for demonstration. It is not company data, real customer behaviour or actual revenue. All metrics are calculated from this sample.
 
+## Live dashboard
+[Launch the interactive Streamlit app](https://saas-appuct-analytics-danj8gxpdbtrwkpnzzfyvk.streamlit.app/)
+
 ## Included
 - Interactive Streamlit dashboard with filters, KPI cards, Plotly charts and CSV export.
 - Synthetic customer dataset.

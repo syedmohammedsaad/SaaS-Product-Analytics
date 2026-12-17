@@ -1,0 +1,10 @@
+Total Customers = DISTINCTCOUNT(saas_customers[customer_id])
+Active Customers = CALCULATE([Total Customers], saas_customers[status] = "Active")
+Churned Customers = CALCULATE([Total Customers], saas_customers[status] = "Churned")
+Customer Churn Rate = DIVIDE([Churned Customers], [Total Customers], 0)
+Estimated Active MRR = CALCULATE(SUM(saas_customers[monthly_price]), saas_customers[status] = "Active")
+Estimated ARR = [Estimated Active MRR] * 12
+Active ARPU = DIVIDE([Estimated Active MRR], [Active Customers], 0)
+Average Sessions = AVERAGE(saas_customers[sessions_30d])
+Average Feature Adoption = AVERAGE(saas_customers[feature_adoption_pct])
+Average NPS = AVERAGE(saas_customers[nps])

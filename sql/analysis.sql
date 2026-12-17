@@ -1,0 +1,7 @@
+-- Load data/saas_customers.csv into saas_customers.
+SELECT COUNT(*) total_customers, SUM(CASE WHEN status='Active' THEN 1 ELSE 0 END) active_customers, ROUND(100.0*AVG(CASE WHEN status='Churned' THEN 1.0 ELSE 0.0 END),2) churn_rate_pct, SUM(CASE WHEN status='Active' THEN monthly_price ELSE 0 END) estimated_mrr FROM saas_customers;
+SELECT plan,COUNT(*) customers,SUM(CASE WHEN status='Active' THEN 1 ELSE 0 END) active_customers,ROUND(100.0*AVG(CASE WHEN status='Churned' THEN 1.0 ELSE 0.0 END),2) churn_pct,SUM(CASE WHEN status='Active' THEN monthly_price ELSE 0 END) estimated_mrr FROM saas_customers GROUP BY plan ORDER BY estimated_mrr DESC;
+SELECT acquisition_channel,COUNT(*) customers,ROUND(100.0*AVG(CASE WHEN status='Churned' THEN 1.0 ELSE 0.0 END),2) churn_pct,ROUND(AVG(nps),2) avg_nps FROM saas_customers GROUP BY acquisition_channel ORDER BY customers DESC;
+SELECT DATE_TRUNC('month',signup_date)::date cohort_month,COUNT(*) new_customers FROM saas_customers GROUP BY 1 ORDER BY 1;
+SELECT status,COUNT(*) customers,ROUND(AVG(sessions_30d),1) avg_sessions,ROUND(AVG(feature_adoption_pct),1) avg_feature_adoption,ROUND(AVG(support_tickets_90d),1) avg_support_tickets FROM saas_customers GROUP BY status;
+SELECT customer_id,plan,sessions_30d,feature_adoption_pct,support_tickets_90d,nps FROM saas_customers WHERE status='Active' AND sessions_30d<8 AND feature_adoption_pct<25 ORDER BY support_tickets_90d DESC,nps ASC;
